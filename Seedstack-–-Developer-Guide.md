@@ -87,7 +87,7 @@ File seedstack-bom-<version>.pom declares framework dependencies, and pulls depe
 
 File distribution-<version>.pom defines the versions versions of the components (coffig, business, addons, etc).
 
-![capture](SeedstackModuleArchitecture.png)
+![Module Architecture](https://github.com/Nheverest/hstseed/blob/master/SeedstackModuleArchitecture.png)
 
 ### Java
 
