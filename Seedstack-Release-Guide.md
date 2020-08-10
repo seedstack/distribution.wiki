@@ -112,7 +112,7 @@ v3.9.1
 - Paste version v3.4.8 (start with a "v") as tag, and comment
 - Paste changes in Comment, with starts to get the bullet list, and adding bold (two stars) on change type. 
 
-![capture](Draft_a_new_release.jpg)
+![Draft a new release](https://github.com/Nheverest/hstseed/blob/master/Draft_a_new_release.jpg)
 
 This triggers a build in Travis CI.
 
