@@ -1,7 +1,3 @@
-
-# Seedstack – Developer Guide
-
-
 ## Overview
 
 ### SCM (Source Code Management)
