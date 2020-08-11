@@ -122,7 +122,9 @@ If required, set upstream in forked project; for example, with distribution proj
 
 First steps are:
 
-1. update project version in pom.xml, if required
+1. update project version in pom.xml files, if required 
+
+   Example: `mvn versions:set versions:commit -DnewVersion=19.11-SNAPSHOT`
 
 1. update CHANGELOG.md file
 
