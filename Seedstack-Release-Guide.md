@@ -43,10 +43,12 @@ If release is required:
 - Releases -> Draft a new release
 - Paste version v3.4.8 (start with a "v") as tag, and comment
 - Paste changes in Comment, with starts to get the bullet list, and adding bold (two stars) on change type. 
-(See capture)
 
 This triggers a build in Travis CI, and pushes the artifacts to bintray
 
+Example:
+ 
+![Draft a new release](https://github.com/Nheverest/hstseed/blob/master/Draft_a_new_release.jpg)
 
 # Exceptions
 
