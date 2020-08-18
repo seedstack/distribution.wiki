@@ -84,6 +84,10 @@ EffectiveConfig tool displays user-defined configuration based on application<.o
 
 ## Usage tips
 
+### Live reload
+
+Applications can be launched using command: mvn seedstack:watch, in parallel with Chrome plugin LiveReload. (new plugin for source change detection).
+
 ### How to populate database
 
 Example with MongoDB for application called hseed, having 
