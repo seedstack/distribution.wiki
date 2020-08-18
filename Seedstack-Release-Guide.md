@@ -30,6 +30,9 @@ This list can be established based on:
 1. bintray
 1. github
 
+Github lists repositories ordered by latest modification date, starting with the most recent. 
+Like in bintray, this enables to identify all components modified since latest change to "distribution" project.
+
 In GitHub, for each component candidate to a new release:
 - Read CHANGELOG.md file to see if a new release is required, and if changes require an update of distribution.
 
