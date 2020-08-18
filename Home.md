@@ -2,12 +2,13 @@
 
 Available Documents:
 - Development:
-    - [Seedstack Software Architecture Overview](Seedstack-Architecture-Overview)
-    - [Seedstack Developer Guide](Seedstack-Developer-Guide)
+    - [Contributing](Contributing)
+    - [Software Architecture Overview](Seedstack-Architecture-Overview)
+    - [Developer Guide](Seedstack-Developer-Guide)
 
 - Release:
-    - [Seedstack CI Overview](Seedstack-CI-Overview)
-    - [Seedstack Release Guide](Seedstack-Release-Guide)
+    - [CI Overview](Seedstack-CI-Overview)
+    - [Release Guide](Seedstack-Release-Guide)
     - [Release Example](Seedstack-Release-Example)
 
 
