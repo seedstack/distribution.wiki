@@ -3,7 +3,7 @@
 Available Documents:
 - Development:
     - [Seedstack Software Architecture Overview](Seedstack-Architecture-Overview)
-    - [Seedstack Developer Guide](Seedstack-–-Developer-Guide)
+    - [Seedstack Developer Guide](Seedstack-Developer-Guide)
 
 - Release:
     - [Seedstack CI Overview](Seedstack-CI-Overview)
