@@ -30,9 +30,25 @@ This list can be established based on:
 1. bintray
 1. github
 
-For each component:
-- Read CHANGELOG.md file to see if a new release is required, and if changes required an update of distribution.
+In GitHub, for each component candidate to a new release:
+- Read CHANGELOG.md file to see if a new release is required, and if changes require an update of distribution.
+
+    For example, updates made to test classes do not require a new release. 
+
 - Read pom.xml to see if component depends on -SNAPSHOT dependencies. If yes, dependency must be released first. 
+
+If release is required:
+- Update changelog version date.
+- Copy changes.
+- Releases -> Draft a new release
+- Paste version v3.4.8 (start with a "v") as tag, and comment
+- Paste changes in Comment, with starts to get the bullet list, and adding bold (two stars) on change type. 
+(See capture)
+
+This triggers a build in Travis CI, and pushes the artifacts to bintray
+
+
+# Exceptions
 
 Note some projects are updated outside of release process:
 - samples
