@@ -30,27 +30,6 @@ This list can be established based on:
 1. bintray
 1. github
 
-## bintray
-
-[bintray](https://bintray.com/seedstack) site is a deposit for Seedstack released deliverables, before they are transfered to Maven Central. 
-
-The "Latest Activity" lists all released components, especially those released after latest "distribution". 
-
-## Github
-[Github](https://github.com/seedstack) is the repository for Seedstack source files.
-
-Projects updated since latest release appear before _distribution_ project. 
-
-
-## Others
-
-### travis-ci
-[travis-ci](https://travis-ci.org) is the tool used for continuous integration. Configuration for each project is defined in .travis.yml file, at the root of the project.
-
-### Maven Central
-
-It is owned by sonatype, and publishing artifacts requires specific credentials.
-
 # Exemple with Release 19.11
 
 No component has been released since version 19.7. 
