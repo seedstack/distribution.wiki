@@ -1,14 +1,12 @@
 Document below describes the steps taken release version 19.11 of Seedstack.
-(Knowing that no component had been released since version 19.7.) 
+
+##  bintray
+
+No component had been released since version 19.7. 
 
 ##  Github
 
-###  Overview
-
-Github lists repositories order by latests modification date, decreasing. 
-Like in bintray, this enables to identify all components modified since latest change to "distribution" project.
-
-###  Release 19.11
+Repositories modified since latest change to "distribution" project:
 
 #### kafka-addon
 Changlog indicates no update since 2.0.0.
@@ -25,8 +23,8 @@ Github:
 - Copy changes.
 - Releases -> Draft a new release
 - Paste version v3.4.8 (start with a "v") as tag, and comment
-- Paste changes in Comment, with starts to get the bullet list, and adding bold (two stars) on change type. 
-(See capture)
+- Paste changes in Comment, with stars to get the bullet list, and adding bold (two stars) on change type. 
+(See capture below)
 
 This triggers a build in Travis CI, and pushes the artifacts to bintray
 
