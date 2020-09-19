@@ -12,6 +12,8 @@ Please see Github recommendations [here](https://github.com/seedstack/distributi
 
 1. update CHANGELOG.md file
 
+1. For an addon, update seed.version and parent-internal to the latest versions
+
 ## Testing
 
 ### Integration tests
