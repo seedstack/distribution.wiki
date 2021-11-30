@@ -1,9 +1,5 @@
 Document below describes the steps taken release version 19.11 of Seedstack.
 
-##  bintray
-
-No component had been released since version 19.7. 
-
 ##  Github
 
 Repositories modified since latest change to "distribution" project:
