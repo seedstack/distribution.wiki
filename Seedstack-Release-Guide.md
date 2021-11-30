@@ -10,7 +10,6 @@ Releasing a new version starts with updating the version in this project:
 Version numbers are formated as follows: 
 	Version number = year.month<.revision>
 Where month can be: 
-- 1 (January)
 - 4 (April)
 - 7 (July) 
 - 11 (November)
@@ -26,14 +25,11 @@ The first step is to identify components to be released, so as to update their v
 
 Each component is then released invidually, ending with distribution project
 
-This list can be established based on:
-1. bintray
-1. github
-
-Github lists repositories ordered by latest modification date, starting with the most recent. 
-Like in bintray, this enables to identify all components modified since latest change to "distribution" project.
+This list can be established with information available on GitHub repositories.
+Repositories are ordered by latest modification date, starting with the most recent, so you can quickly determine what has changed since last distribution release. 
 
 In GitHub, for each component candidate to a new release:
+
 - Read CHANGELOG.md file to see if a new release is required, and if changes require an update of distribution.
 
     For example, updates made to test classes do not require a new release. 
@@ -56,7 +52,7 @@ Example:
 # Exceptions
 
 Note some projects are updated outside of release process:
-- samples
-- website
-- seedstack.github.io
+- samples (we build only snapshots of it)
+- website (it is never released but continuously updated)
+- seedstack.github.io (automatically updated by the website build process)
 
