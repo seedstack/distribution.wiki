@@ -1,5 +1,3 @@
-[wiki under construction]
-
 Available Documents:
 - Development:
     - [Contributing](Contributing)
